@@ -1,0 +1,23 @@
+Total # of files: 401
+Total unique words across all files: 13126
+
+Finding k=5 clusters...
+
+updating centroid [iteration]: 0
+updating centroid [iteration]: 1
+updating centroid [iteration]: 2
+updating centroid [iteration]: 3
+updating centroid [iteration]: 4
+updating centroid [iteration]: 5
+updating centroid [iteration]: 6
+
+Top 5 Words per Cluster (ties included)
+Cluster    # Files    Top Words (word)                                                                
+------------------------------------------------------------------------------------------------------
+0          8          ink, printer, cartridges, light, silicon                                        
+1          34         apple, lycos, skype, screensaver, china                                         
+2          79         security, virus, microsoft, email, software                                     
+3          136        mobile, music, phone, phones, digital                                           
+4          144        game, games, broadband, bt, search                                              
+
+Overall Silhouette score: 0.02476326662186749
