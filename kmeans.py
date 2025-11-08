@@ -6,7 +6,7 @@ import os
 import re
 
 def build_bow(path):
-    tf_bow={}
+    tf_bow=[]
     doc_list=[]
     freq_total_hash={}
     word_amount=0
